@@ -8,7 +8,7 @@ export const SITE: SiteConfig = {
   "shortName": "AnualIPTV",
   "tagline": "IPTV Plano Anual por R$280 (R$23,33/mês) com 2 telas e garantia de teste",
   "homeTitle": "IPTV Plano Anual: 12 Meses por R$280 (R$23,33/mês)",
-  "homeDescription": "Economize 33% com o plano anual de IPTV: 12 meses por R$280 (equivale a R$23,33/mês) com 35.000+ canais em 4K, 2 telas simultâneas e teste grátis prévio de 5 horas.",
+  "homeDescription": "IPTV plano anual por R$280 (12 meses a R$23,33/mês) com 35.000+ canais em 4K, 2 telas simultâneas e teste grátis de 5 horas pelo WhatsApp.",
   "themeColor": "#09101f",
   "layoutVariant": "centered",
   "whatsappPhone": "5562982658713",
