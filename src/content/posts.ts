@@ -1,19 +1,18 @@
-import imgSemTravar from "@/assets/blog/iptv-sem-travar.webp";
-import imgComoEscolher from "@/assets/blog/como-escolher.webp";
-import imgSmartTv from "@/assets/blog/smart-tv.webp";
-import imgFutebol from "@/assets/blog/futebol.webp";
-import imgGuiaIptv from "@/assets/blog/guia-iptv.webp";
-import imgAppsIptv from "@/assets/blog/apps-iptv.webp";
-import imgIptv4k from "@/assets/blog/iptv-4k.webp";
-import imgIptvAndroid from "@/assets/blog/iptv-android.webp";
-import imgIptvLegal from "@/assets/blog/iptv-legal.webp";
-import imgIptvVsStreaming from "@/assets/blog/iptv-vs-streaming.webp";
-import imgPagamentoSeguro from "@/assets/blog/pagamento-seguro.webp";
+import imgPost0 from "@/assets/blog/como-assinar-plano-anual-iptv.webp";
+import imgPost1 from "@/assets/blog/como-escolher-plano-anual-iptv.webp";
+import imgPost2 from "@/assets/blog/desconto-plano-anual-iptv.webp";
+import imgPost3 from "@/assets/blog/iptv-anual-com-teste-gratis.webp";
+import imgPost4 from "@/assets/blog/iptv-anual-mais-de-um-aparelho.webp";
+import imgPost5 from "@/assets/blog/iptv-anual-ou-semestral.webp";
+import imgPost6 from "@/assets/blog/iptv-anual-vs-mensal-qual-vale-mais.webp";
+import imgPost7 from "@/assets/blog/iptv-plano-anual-para-familia.webp";
+import imgPost8 from "@/assets/blog/iptv-plano-anual-vale-a-pena.webp";
+import imgPost9 from "@/assets/blog/renovacao-plano-anual-iptv.webp";
 import type { BlogPost } from "./types";
 
 export const POSTS: BlogPost[] = [
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost0,
   "slug": "como-assinar-plano-anual-iptv",
   "title": "Como assinar o plano anual de IPTV passo a passo",
   "seoTitle": "Como assinar o plano anual de IPTV passo a passo | Blog Anual IPTV",
@@ -97,7 +96,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost1,
   "slug": "como-escolher-plano-anual-iptv",
   "title": "Como escolher o plano anual de IPTV sem errar",
   "seoTitle": "Como escolher o plano anual de IPTV sem errar | Blog Anual IPTV",
@@ -166,7 +165,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost2,
   "slug": "desconto-plano-anual-iptv",
   "title": "Desconto no plano anual de IPTV: quanto você economiza",
   "seoTitle": "Desconto no plano anual de IPTV: quanto você economiza | Blog Anual IPTV",
@@ -257,7 +256,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost3,
   "slug": "iptv-anual-com-teste-gratis",
   "title": "IPTV anual com teste grátis: como funciona",
   "seoTitle": "IPTV anual com teste grátis: como funciona | Blog Anual IPTV",
@@ -341,7 +340,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost4,
   "slug": "iptv-anual-mais-de-um-aparelho",
   "title": "Plano anual de IPTV em mais de um aparelho: o que perguntar",
   "seoTitle": "Plano anual de IPTV em mais de um aparelho: o que perguntar | Blog Anual IPTV",
@@ -429,7 +428,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost5,
   "slug": "iptv-anual-ou-semestral",
   "title": "IPTV anual ou semestral: qual plano escolher?",
   "seoTitle": "IPTV anual ou semestral: qual plano escolher? | Blog Anual IPTV",
@@ -520,7 +519,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost6,
   "slug": "iptv-anual-vs-mensal-qual-vale-mais",
   "title": "IPTV anual vs mensal: qual vale mais a pena?",
   "seoTitle": "IPTV anual vs mensal: qual vale mais a pena? | Blog Anual IPTV",
@@ -589,7 +588,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost7,
   "slug": "iptv-plano-anual-para-familia",
   "title": "IPTV plano anual para a família: um ano de TV para todos",
   "seoTitle": "IPTV plano anual para a família: um ano de TV para todos | Blog Anual IPTV",
@@ -673,7 +672,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost8,
   "slug": "iptv-plano-anual-vale-a-pena",
   "title": "IPTV plano anual vale a pena? A conta completa",
   "seoTitle": "IPTV plano anual vale a pena? A conta completa | Blog Anual IPTV",
@@ -757,7 +756,7 @@ export const POSTS: BlogPost[] = [
   ]
 },
 {
-  "image": imgPagamentoSeguro,
+  "image": imgPost9,
   "slug": "renovacao-plano-anual-iptv",
   "title": "Renovação do plano anual IPTV: como funciona",
   "seoTitle": "Renovação do plano anual IPTV: como funciona | Blog Anual IPTV",
