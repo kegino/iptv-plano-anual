@@ -18,10 +18,10 @@ export const SITE: SiteConfig = {
   "heroTitleStart": "IPTV Plano Anual:",
   "heroTitleHighlight": "1 ano inteiro por R$280",
   "heroTitleEnd": "e preço travado sem reajuste",
-  "heroLead": "Economize R$140 no ano em comparação ao plano mensal. São 12 meses de 35.000+ canais em 4K, filmes, séries e futebol com 2 telas simultâneas — e você testa 5 horas grátis antes.",
+  "heroLead": "Economize R$140 no ano em comparação ao plano mensal. São 12 meses de 35.000+ canais em 4K, filmes, séries e futebol com 2 telas simultâneas, e você testa 5 horas grátis antes.",
   "heroPrimaryCta": "Testar Grátis Antes",
   "heroSecondaryCta": "Garantir Plano Anual",
-  "heroAlt": "Cinema em casa premium para toda a família — IPTV Plano Anual",
+  "heroAlt": "Cinema em casa premium para toda a família, IPTV Plano Anual",
   "heroSpecs": [
     {
       "label": "Custo Mensal",
@@ -54,7 +54,7 @@ export const SITE: SiteConfig = {
     {
       "icon": "sparkles",
       "title": "Economia real de R$140/ano",
-      "desc": "12 meses no mensal sairiam por R$420; no plano anual você paga R$280 — apenas R$23,33 por mês."
+      "desc": "12 meses no mensal sairiam por R$420; no plano anual você paga R$280, apenas R$23,33 por mês."
     },
     {
       "icon": "layers",
@@ -94,17 +94,17 @@ export const SITE: SiteConfig = {
     {
       "label": "Trimestral (3 meses)",
       "value": "R$30,00/mês",
-      "detail": "R$90 por trimestre — economiza R$15 a cada 3 meses."
+      "detail": "R$90 por trimestre, economiza R$15 a cada 3 meses."
     },
     {
       "label": "Semestral (6 meses)",
       "value": "R$28,33/mês",
-      "detail": "R$170 por semestre — economiza R$40 a cada 6 meses."
+      "detail": "R$170 por semestre, economiza R$40 a cada 6 meses."
     },
     {
       "label": "Anual (12 meses)",
       "value": "R$23,33/mês",
-      "detail": "R$280 no ano — economia máxima de R$140 e 12 meses sem preocupação."
+      "detail": "R$280 no ano, economia máxima de R$140 e 12 meses sem preocupação."
     }
   ],
   "plansEyebrow": "Todos os ciclos disponíveis",
@@ -204,7 +204,7 @@ export const SITE: SiteConfig = {
     {
       "n": "05",
       "title": "Configure nos aparelhos da casa",
-      "desc": "Smart TV, TV Box, celular ou PC — ajudamos a configurar todos."
+      "desc": "Smart TV, TV Box, celular ou PC, ajudamos a configurar todos."
     },
     {
       "n": "06",
@@ -221,7 +221,7 @@ export const SITE: SiteConfig = {
   "homeFaq": [
     {
       "q": "Quanto custa o plano anual de IPTV?",
-      "a": "O plano anual custa R$280 por 12 meses completos — o equivalente a R$23,33 por mês (economia de R$140 frente ao plano mensal de R$35)."
+      "a": "O plano anual custa R$280 por 12 meses completos, o equivalente a R$23,33 por mês (economia de R$140 frente ao plano mensal de R$35)."
     },
     {
       "q": "Posso testar antes de fechar 1 ano inteiro?",
@@ -237,7 +237,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "Quais formas de pagamento aceitam no plano anual?",
-      "a": "Aceitamos Pix com liberação imediata e cartão de crédito — consulte condições diretamente pelo WhatsApp."
+      "a": "Aceitamos Pix com liberação imediata e cartão de crédito, consulte condições diretamente pelo WhatsApp."
     },
     {
       "q": "O plano anual renova automaticamente depois de 12 meses?",
