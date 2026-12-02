@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://iptvplanoanual.site/sitemap.xml
