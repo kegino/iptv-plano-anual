@@ -37,7 +37,7 @@ export const POSTS: BlogPost[] = [
       "id": "passo2",
       "heading": "Passo 2 — Escolha o anual com certeza",
       "paragraphs": [
-        "Com o teste aprovado, confirme que o anual é o plano certo para você: uso diário, em casa, nos mesmos aparelhos, por 12 meses. Compare com os outros planos — Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280 — e veja se o menor custo mensal (cerca de R$23,33) compensa o compromisso de um ano.",
+        "Com o teste aprovado, confirme que o anual é o plano certo para você: uso diário, em casa, nos mesmos aparelhos, por 12 meses. Compare com os outros planos — Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300 — e veja se o menor custo mensal (cerca de R$25,00) compensa o compromisso de um ano.",
         "Se a família inteira vai usar, o anual fica ainda mais barato por pessoa — veja o artigo sobre o plano anual para a família. Se o uso for esporádico, o mensal é melhor. Decidiu pelo anual? Siga para o passo 3."
       ],
       "bullets": []
@@ -46,7 +46,7 @@ export const POSTS: BlogPost[] = [
       "id": "passo3",
       "heading": "Passo 3 — Chame no WhatsApp e confirme o valor",
       "paragraphs": [
-        "Chame no WhatsApp e informe que quer assinar o plano anual. Confirme o valor — R$280 por 12 meses — e pergunte o que precisa saber antes de pagar: como funciona a renovação ao fim dos 12 meses? Como funciona o cancelamento? As condições de renovação devem ser confirmadas no WhatsApp antes de assinar. Para cancelamento ou troca de plano, fale no WhatsApp antes de assinar.",
+        "Chame no WhatsApp e informe que quer assinar o plano anual. Confirme o valor — R$300 por 12 meses — e pergunte o que precisa saber antes de pagar: como funciona a renovação ao fim dos 12 meses? Como funciona o cancelamento? As condições de renovação devem ser confirmadas no WhatsApp antes de assinar. Para cancelamento ou troca de plano, fale no WhatsApp antes de assinar.",
         "Anote as respostas. Um atendimento sério responde com clareza; respostas vagas são sinal de alerta. Não pague nada antes de ter as respostas — e pague somente pelos canais oficiais, nunca por links ou chaves enviados por terceiros."
       ],
       "bullets": []
@@ -144,7 +144,7 @@ export const POSTS: BlogPost[] = [
       "id": "conclusao",
       "heading": "Conclusão",
       "paragraphs": [
-        "O plano anual certo é o do serviço que você já testou e aprovou. Se o teste foi bom, R$280 por 12 meses é um bom negócio. Se o teste deixou dúvidas, o mensal por R$35 é a decisão mais barata — e a mais inteligente."
+        "O plano anual certo é o do serviço que você já testou e aprovou. Se o teste foi bom, R$300 por 12 meses é um bom negócio. Se o teste deixou dúvidas, o mensal por R$35 é a decisão mais barata — e a mais inteligente."
       ],
       "bullets": []
     }
@@ -181,8 +181,8 @@ export const POSTS: BlogPost[] = [
       "id": "precos",
       "heading": "Os preços oficiais — e a conta do desconto",
       "paragraphs": [
-        "Os planos oficiais são: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. O anual custa cerca de R$23,33 por mês — contra R$35 do mensal. É essa diferença que forma o desconto: você paga menos por mês em troca de fechar 12 meses de uma vez.",
-        "Não há taxa escondida na conta: o valor do anual é R$280 pelo período de 12 meses. Antes de fechar, confirme o valor no WhatsApp e na página de planos — preços podem mudar, e a confirmação evita surpresa."
+        "Os planos oficiais são: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. O anual custa cerca de R$25,00 por mês — contra R$35 do mensal. É essa diferença que forma o desconto: você paga menos por mês em troca de fechar 12 meses de uma vez.",
+        "Não há taxa escondida na conta: o valor do anual é R$300 pelo período de 12 meses. Antes de fechar, confirme o valor no WhatsApp e na página de planos — preços podem mudar, e a confirmação evita surpresa."
       ],
       "bullets": []
     },
@@ -193,8 +193,8 @@ export const POSTS: BlogPost[] = [
         "Quanto mais longo o plano, menor o custo mensal — e o anual é o menor de todos. O comparativo completo está em anual vs mensal."
       ],
       "bullets": [
-        "Contra o mensal: 12 × R$35 = R$420 no ano. O anual (R$280) economiza R$140 — quatro meses de mensal grátis, na prática.",
-        "Contra o trimestral: 4 × R$90 = R$360 no ano. O anual economiza R$80.",
+        "Contra o mensal: 12 × R$35 = R$420 no ano. O anual (R$300) economiza R$140 — quatro meses de mensal grátis, na prática.",
+        "Contra o trimestral: 4 × R$100 = R$360 no ano. O anual economiza R$80.",
         "Contra o semestral: 2 × R$170 = R$340 no ano. O anual economiza R$60."
       ]
     },
@@ -211,7 +211,7 @@ export const POSTS: BlogPost[] = [
       "id": "cuidado",
       "heading": "O cuidado com “desconto” que não é desconto",
       "paragraphs": [
-        "Desconfie de “desconto” que não parte dos preços oficiais: se alguém oferece o anual por um valor muito abaixo de R$280, ou promete “vitalício” e “para sempre”, desconfie. Preço muito abaixo do oficial costuma esconder serviço instável, sem suporte ou sem licença — e IPTV é uma tecnologia legal, mas vender acesso a canais pagos sem licença não é.",
+        "Desconfie de “desconto” que não parte dos preços oficiais: se alguém oferece o anual por um valor muito abaixo de R$300, ou promete “vitalício” e “para sempre”, desconfie. Preço muito abaixo do oficial costuma esconder serviço instável, sem suporte ou sem licença — e IPTV é uma tecnologia legal, mas vender acesso a canais pagos sem licença não é.",
         "O desconto real é o do plano oficial, na página de planos e no WhatsApp oficial. Qualquer oferta fora disso — em grupos, em anúncios estranhos, com pressa para pagar — merece desconfiança. Não pague por fora dos canais oficiais."
       ],
       "bullets": []
@@ -224,7 +224,7 @@ export const POSTS: BlogPost[] = [
       ],
       "bullets": [
         "Faça o teste grátis de 4 horas e aprove o serviço nos seus horários.",
-        "Confirme o valor do anual no WhatsApp: R$280 por 12 meses.",
+        "Confirme o valor do anual no WhatsApp: R$300 por 12 meses.",
         "Pergunte sobre renovação e cancelamento antes de pagar: As condições de renovação devem ser confirmadas no WhatsApp antes de assinar. Para cancelamento ou troca de plano, fale no WhatsApp antes de assinar.",
         "Assine pelo canal oficial e guarde o comprovante."
       ]
@@ -233,7 +233,7 @@ export const POSTS: BlogPost[] = [
       "id": "faq",
       "heading": "Perguntas frequentes",
       "paragraphs": [
-        "O anual tem desconto maior em alguma época? Confirme no WhatsApp as promoções disponíveis. Pergunte no WhatsApp se há alguma condição especial vigente — o preço oficial é R$280.",
+        "O anual tem desconto maior em alguma época? Confirme no WhatsApp as promoções disponíveis. Pergunte no WhatsApp se há alguma condição especial vigente — o preço oficial é R$300.",
         "Desconto vale para renovação também? Confirme no WhatsApp se há desconto na renovação. Pergunte antes de vencer: o valor pode ser o mesmo ou ter condição diferente.",
         "Posso pagar o anual no Pix? Sim, o Pix é uma das formas aceitas. Aceitamos Pix e cartão de crédito."
       ],
@@ -247,7 +247,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Qual o ponto principal sobre Os preços oficiais — e a conta do desconto?",
-      "a": "Os planos oficiais são: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. O anual custa cerca de R$23,33 por mês — contra R$35 do mensal. É essa diferença que forma o desconto: você paga menos por mês em troca de fechar 12 meses de uma vez."
+      "a": "Os planos oficiais são: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. O anual custa cerca de R$25,00 por mês — contra R$35 do mensal. É essa diferença que forma o desconto: você paga menos por mês em troca de fechar 12 meses de uma vez."
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
@@ -290,8 +290,8 @@ export const POSTS: BlogPost[] = [
       "id": "aprova",
       "heading": "Quando o teste aprova o anual",
       "paragraphs": [
-        "O teste aprova o anual quando três condições se juntam: estabilidade no horário de pico, imagem boa nos seus canais de sempre e app confortável no seu aparelho. Se as três estiverem certas, fechar 12 meses é uma decisão tranquila — e o anual por R$280 sai por cerca de R$23,33 por mês, o menor custo mensal entre os planos.",
-        "Compare com os outros planos antes de fechar: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. O anual só vale se você vai usar o ano inteiro — se o uso for esporádico, o mensal pode ser melhor. Veja os detalhes na página de planos."
+        "O teste aprova o anual quando três condições se juntam: estabilidade no horário de pico, imagem boa nos seus canais de sempre e app confortável no seu aparelho. Se as três estiverem certas, fechar 12 meses é uma decisão tranquila — e o anual por R$300 sai por cerca de R$25,00 por mês, o menor custo mensal entre os planos.",
+        "Compare com os outros planos antes de fechar: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. O anual só vale se você vai usar o ano inteiro — se o uso for esporádico, o mensal pode ser melhor. Veja os detalhes na página de planos."
       ],
       "bullets": []
     },
@@ -396,7 +396,7 @@ export const POSTS: BlogPost[] = [
       "id": "decidir",
       "heading": "Decidindo o anual para a casa inteira",
       "paragraphs": [
-        "Com as respostas em mãos, a decisão é simples: se o limite cobre o uso da casa — e o teste aprovou estabilidade, catálogo e app —, o anual por R$280 é a melhor compra, com o menor custo mensal (cerca de R$23,33). Veja também o artigo sobre o plano anual para a família e os planos.",
+        "Com as respostas em mãos, a decisão é simples: se o limite cobre o uso da casa — e o teste aprovou estabilidade, catálogo e app —, o anual por R$300 é a melhor compra, com o menor custo mensal (cerca de R$25,00). Veja também o artigo sobre o plano anual para a família e os planos.",
         "Se o limite não cobrir, não force: avalie o uso real da casa e pergunte sobre as opções. Um ano é tempo demais para conviver com um limite que não atende — melhor resolver antes de assinar."
       ],
       "bullets": []
@@ -433,7 +433,7 @@ export const POSTS: BlogPost[] = [
   "title": "IPTV anual ou semestral: qual plano escolher?",
   "seoTitle": "IPTV anual ou semestral: qual plano escolher? | Blog Anual IPTV",
   "description": "IPTV anual ou semestral: compare preços, custo mensal, economia e compromisso — e descubra qual plano combina com o seu uso.",
-  "lead": "Anual R$280 ou semestral R$170? A diferença parece pequena, mas a conta e o compromisso mudam. Este guia compara os dois planos lado a lado para você escolher com certeza.",
+  "lead": "Anual R$300 ou semestral R$170? A diferença parece pequena, mas a conta e o compromisso mudam. Este guia compara os dois planos lado a lado para você escolher com certeza.",
   "imageAlt": "IPTV anual ou semestral: qual plano escolher? | Anual IPTV",
   "date": "2026-10-24",
   "author": "Equipe Anual IPTV",
@@ -444,8 +444,8 @@ export const POSTS: BlogPost[] = [
       "id": "precos",
       "heading": "Os preços lado a lado",
       "paragraphs": [
-        "Os planos oficiais são: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. O semestral custa R$170 por 6 meses; o anual, R$280 por 12 meses. A diferença entre os dois é de R$110 — e é ela que você precisa avaliar.",
-        "Dois semestres custariam 2 × R$170 = R$340. Um ano no anual custa R$280. Ou seja: o anual economiza R$60 contra dois semestres seguidos. Mas o semestral exige metade do compromisso de uma vez — e é aí que a decisão se define."
+        "Os planos oficiais são: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. O semestral custa R$170 por 6 meses; o anual, R$300 por 12 meses. A diferença entre os dois é de R$110 — e é ela que você precisa avaliar.",
+        "Dois semestres custariam 2 × R$170 = R$340. Um ano no anual custa R$300. Ou seja: o anual economiza R$60 contra dois semestres seguidos. Mas o semestral exige metade do compromisso de uma vez — e é aí que a decisão se define."
       ],
       "bullets": []
     },
@@ -456,9 +456,9 @@ export const POSTS: BlogPost[] = [
         "O anual tem o menor custo mensal de todos — R$5 a menos por mês que o semestral. Em um ano, a diferença é de R$60. Não é uma fortuna, mas é dinheiro real — e o anual ainda resolve a TV por 12 meses de uma vez."
       ],
       "bullets": [
-        "Anual: R$280 por 12 meses — cerca de R$23,33 por mês.",
+        "Anual: R$300 por 12 meses — cerca de R$25,00 por mês.",
         "Semestral: R$170 por 6 meses — cerca de R$28,33 por mês.",
-        "Trimestral: R$90 por 3 meses — R$30 por mês.",
+        "Trimestral: R$100 por 3 meses — R$ 33,33 por mês.",
         "Mensal: R$35 por mês."
       ]
     },
@@ -510,7 +510,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Qual o ponto principal sobre Os preços lado a lado?",
-      "a": "Os planos oficiais são: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. O semestral custa R$170 por 6 meses; o anual, R$280 por 12 meses. A diferença entre os dois é de R$110 — e é ela que você precisa avaliar."
+      "a": "Os planos oficiais são: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. O semestral custa R$170 por 6 meses; o anual, R$300 por 12 meses. A diferença entre os dois é de R$110 — e é ela que você precisa avaliar."
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
@@ -543,7 +543,7 @@ export const POSTS: BlogPost[] = [
       "id": "para-quem-anual",
       "heading": "Para quem o anual vale mais",
       "paragraphs": [
-        "Para quem já testou e aprovou o serviço, assiste TV todos os dias e não quer acompanhar vencimento. A economia de R$140 no ano é real, e a comodidade de resolver o ano inteiro de uma vez também conta."
+        "Para quem já testou e aprovou o serviço, assiste TV todos os dias e não quer acompanhar vencimento. A economia de R$120 no ano é real, e a comodidade de resolver o ano inteiro de uma vez também conta."
       ],
       "bullets": []
     },
@@ -559,7 +559,7 @@ export const POSTS: BlogPost[] = [
       "id": "meio-termo",
       "heading": "O meio-termo: trimestral e semestral",
       "paragraphs": [
-        "O trimestral (R$90, R$30 por mês) e o semestral (R$170, R$28,33 por mês) ficam entre os dois: economia parcial com compromisso parcial. São boas opções para quem aprovou o teste mas ainda não quer fechar 12 meses."
+        "O trimestral (R$100, R$ 33,33 por mês) e o semestral (R$170, R$28,33 por mês) ficam entre os dois: economia parcial com compromisso parcial. São boas opções para quem aprovou o teste mas ainda não quer fechar 12 meses."
       ],
       "bullets": []
     },
@@ -567,7 +567,7 @@ export const POSTS: BlogPost[] = [
       "id": "conclusao",
       "heading": "Conclusão",
       "paragraphs": [
-        "A ordem certa é: teste grátis, depois mensal, depois anual. Quem pula o teste e fecha o ano no escuro economiza R$140 e arrisca R$280. Teste primeiro no WhatsApp."
+        "A ordem certa é: teste grátis, depois mensal, depois anual. Quem pula o teste e fecha o ano no escuro economiza R$140 e arrisca R$300. Teste primeiro no WhatsApp."
       ],
       "bullets": []
     }
@@ -604,8 +604,8 @@ export const POSTS: BlogPost[] = [
       "id": "custo",
       "heading": "Custo por pessoa: a conta da família",
       "paragraphs": [
-        "O plano anual custa R$280 por 12 meses — cerca de R$23,33 por mês. Dividido por uma família de quatro pessoas, dá menos de R$6 por pessoa por mês. É essa conta que faz o anual valer tanto para a casa inteira: o custo por pessoa cai, e todo mundo assiste no mesmo plano.",
-        "Compare com os outros planos antes de fechar: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. Para uma pessoa só, o anual já é o menor custo mensal; para a família, a diferença fica ainda maior. Veja os detalhes na página de planos."
+        "O plano anual custa R$300 por 12 meses — cerca de R$25,00 por mês. Dividido por uma família de quatro pessoas, dá menos de R$6 por pessoa por mês. É essa conta que faz o anual valer tanto para a casa inteira: o custo por pessoa cai, e todo mundo assiste no mesmo plano.",
+        "Compare com os outros planos antes de fechar: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. Para uma pessoa só, o anual já é o menor custo mensal; para a família, a diferença fica ainda maior. Veja os detalhes na página de planos."
       ],
       "bullets": []
     },
@@ -663,7 +663,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Qual o ponto principal sobre Custo por pessoa: a conta da família?",
-      "a": "O plano anual custa R$280 por 12 meses — cerca de R$23,33 por mês. Dividido por uma família de quatro pessoas, dá menos de R$6 por pessoa por mês. É essa conta que faz o anual valer tanto para a casa inteira: o custo por pessoa cai, e todo mundo assiste no mes..."
+      "a": "O plano anual custa R$300 por 12 meses — cerca de R$25,00 por mês. Dividido por uma família de quatro pessoas, dá menos de R$6 por pessoa por mês. É essa conta que faz o anual valer tanto para a casa inteira: o custo por pessoa cai, e todo mundo assiste no mes..."
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
@@ -677,7 +677,7 @@ export const POSTS: BlogPost[] = [
   "title": "IPTV plano anual vale a pena? A conta completa",
   "seoTitle": "IPTV plano anual vale a pena? A conta completa | Blog Anual IPTV",
   "description": "IPTV plano anual vale a pena? A conta completa: custo mensal, economia no ano, para quem vale e quando o mensal é melhor.",
-  "lead": "Fechar 12 meses de IPTV é uma decisão de R$280 — e a pergunta certa não é se o anual é bom, e sim se ele é bom para você. Este artigo faz a conta completa, sem enrolação.",
+  "lead": "Fechar 12 meses de IPTV é uma decisão de R$300 — e a pergunta certa não é se o anual é bom, e sim se ele é bom para você. Este artigo faz a conta completa, sem enrolação.",
   "imageAlt": "IPTV plano anual vale a pena? A conta completa | Anual IPTV",
   "date": "2026-09-29",
   "author": "Equipe Anual IPTV",
@@ -688,7 +688,7 @@ export const POSTS: BlogPost[] = [
       "id": "conta",
       "heading": "A conta: quanto custa o ano em cada plano",
       "paragraphs": [
-        "Os planos oficiais são: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. Um ano no mensal custaria 12 × R$35 = R$420. Um ano no trimestral custaria 4 × R$90 = R$360. Um ano no semestral custaria 2 × R$170 = R$340. O anual custa R$280 — o menor custo mensal, cerca de R$23,33 por mês.",
+        "Os planos oficiais são: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. Um ano no mensal custaria 12 × R$35 = R$420. Um ano no trimestral custaria 4 × R$100 = R$360. Um ano no semestral custaria 2 × R$170 = R$340. O anual custa R$300 — o menor custo mensal, cerca de R$25,00 por mês.",
         "A diferença é real: R$140 a menos que o mensal ao longo de um ano, R$80 a menos que o trimestral e R$60 a menos que o semestral. Mas a economia só existe se você usar o ano inteiro — e é aí que a decisão se define."
       ],
       "bullets": []
@@ -707,7 +707,7 @@ export const POSTS: BlogPost[] = [
       "heading": "Para quem o anual não vale",
       "paragraphs": [
         "O anual não vale para quem assiste pouco — uma ou duas vezes por semana, fora do horário de pico. Não vale para quem ainda não testou o serviço, para quem vai mudar de casa ou de internet nos próximos meses, nem para quem divide o uso entre muitas casas e aparelhos.",
-        "Nesses casos, o mensal por R$35 é a decisão mais inteligente: você usa um mês, avalia com calma e decide depois — sem amarrar R$280 num serviço que você ainda não conhece. O guia de como escolher o plano anual de IPTV detalha o passo a passo da escolha."
+        "Nesses casos, o mensal por R$35 é a decisão mais inteligente: você usa um mês, avalia com calma e decide depois — sem amarrar R$300 num serviço que você ainda não conhece. O guia de como escolher o plano anual de IPTV detalha o passo a passo da escolha."
       ],
       "bullets": []
     },
@@ -715,7 +715,7 @@ export const POSTS: BlogPost[] = [
       "id": "economia",
       "heading": "A economia real — e o que ela exige",
       "paragraphs": [
-        "A economia do anual é de R$140 no ano contra o mensal — mas ela exige compromisso: 12 meses do mesmo serviço. Se você parar de usar no sexto mês, a economia vira prejuízo: R$280 pagos por seis meses de uso, contra R$210 que seis meses no mensal custariam.",
+        "A economia do anual é de R$140 no ano contra o mensal — mas ela exige compromisso: 12 meses do mesmo serviço. Se você parar de usar no sexto mês, a economia vira prejuízo: R$300 pagos por seis meses de uso, contra R$210 que seis meses no mensal custariam.",
         "Por isso, a regra é: só feche o anual depois do teste. Peça o teste grátis de 4 horas, assista nos seus horários, nos seus canais e no seu aparelho — e, se o teste aprovar, feche o anual tranquilo. A economia é real, mas só para quem usa."
       ],
       "bullets": []
@@ -733,7 +733,7 @@ export const POSTS: BlogPost[] = [
       "id": "faq",
       "heading": "Perguntas frequentes",
       "paragraphs": [
-        "O anual é sempre mais barato? Por mês, sim: cerca de R$23,33 contra R$35 do mensal. Mas só economiza quem usa o ano inteiro.",
+        "O anual é sempre mais barato? Por mês, sim: cerca de R$25,00 contra R$35 do mensal. Mas só economiza quem usa o ano inteiro.",
         "Posso parcelar o anual? Aceitamos Pix e cartão de crédito. Pergunte no WhatsApp quais formas são aceitas — o Pix é uma delas.",
         "E se eu me arrepender depois de assinar? Pergunte sobre cancelamento antes de fechar: não assine sem saber."
       ],
@@ -747,7 +747,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Qual o ponto principal sobre A conta: quanto custa o ano em cada plano?",
-      "a": "Os planos oficiais são: Mensal R$35, Trimestral R$90, Semestral R$170 e Anual R$280. Um ano no mensal custaria 12 × R$35 = R$420. Um ano no trimestral custaria 4 × R$90 = R$360. Um ano no semestral custaria 2 × R$170 = R$340. O anual custa R$280 — o menor cust..."
+      "a": "Os planos oficiais são: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. Um ano no mensal custaria 12 × R$35 = R$420. Um ano no trimestral custaria 4 × R$100 = R$360. Um ano no semestral custaria 2 × R$170 = R$340. O anual custa R$300 — o menor cust..."
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
@@ -794,7 +794,7 @@ export const POSTS: BlogPost[] = [
       "id": "preco",
       "heading": "Preço da renovação: o que perguntar",
       "paragraphs": [
-        "O preço da renovação é a pergunta que mais importa — e a que mais precisa ser feita antes de vencer. O preço da renovação deve ser confirmado no WhatsApp antes de assinar. Pergunte no WhatsApp: o valor é o mesmo da primeira assinatura (R$280 pelo anual)? Há desconto para quem renova? E se eu quiser mudar para outro plano na renovação?",
+        "O preço da renovação é a pergunta que mais importa — e a que mais precisa ser feita antes de vencer. O preço da renovação deve ser confirmado no WhatsApp antes de assinar. Pergunte no WhatsApp: o valor é o mesmo da primeira assinatura (R$300 pelo anual)? Há desconto para quem renova? E se eu quiser mudar para outro plano na renovação?",
         "Não presuma que o preço é o mesmo: preços podem mudar, e a renovação é o momento de confirmar — não de descobrir depois. Anote a resposta e compare com os planos atuais na página de planos antes de pagar."
       ],
       "bullets": []
@@ -812,7 +812,7 @@ export const POSTS: BlogPost[] = [
       "id": "mudar",
       "heading": "Vale mudar de plano na renovação?",
       "paragraphs": [
-        "A renovação é o melhor momento para mudar de plano: para cima, para baixo ou para outra duração. Se o ano foi de uso intenso, o anual continua sendo o menor custo mensal. Se o uso foi esporádico, o semestral (R$170) ou o trimestral (R$90) podem fazer mais sentido — ou até o mensal (R$35), se a rotina mudou.",
+        "A renovação é o melhor momento para mudar de plano: para cima, para baixo ou para outra duração. Se o ano foi de uso intenso, o anual continua sendo o menor custo mensal. Se o uso foi esporádico, o semestral (R$170) ou o trimestral (R$100) podem fazer mais sentido — ou até o mensal (R$35), se a rotina mudou.",
         "Compare os planos com o uso real do ano que passou, não com a expectativa do ano anterior. E leia o comparativo de anual vs mensal antes de decidir — ele mostra a conta de cada plano com clareza."
       ],
       "bullets": []

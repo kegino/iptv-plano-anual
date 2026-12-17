@@ -6,31 +6,31 @@ export const SITE: SiteConfig = {
   "siteUrl": "https://iptvplanoanual.site",
   "brandName": "Anual IPTV",
   "shortName": "AnualIPTV",
-  "tagline": "IPTV Plano Anual por R$280 (R$23,33/mês) com 2 telas e garantia de teste",
-  "homeTitle": "IPTV Plano Anual: 12 Meses por R$280 (R$23,33/mês)",
-  "homeDescription": "IPTV plano anual por R$280 (12 meses a R$23,33/mês) com 35.000+ canais em 4K, 2 telas simultâneas e teste grátis de 4 horas pelo WhatsApp.",
+  "tagline": "IPTV Plano Anual por R$300 (R$25,00/mês) com 2 telas e garantia de teste",
+  "homeTitle": "IPTV Plano Anual: 12 Meses por R$300 (R$25,00/mês)",
+  "homeDescription": "IPTV plano anual por R$300 (12 meses a R$25,00/mês) com 35.000+ canais em 4K, 2 telas simultâneas e teste grátis de 4 horas pelo WhatsApp.",
   "themeColor": "#09101f",
   "layoutVariant": "centered",
   "whatsappPhone": "5562982658713",
   "whatsappFormatted": "+55 62 98265-8713",
   "whatsappDefaultKeyword": "iptv plano anual",
-  "heroBadge": "12 Meses por R$280 • Equivale a R$23,33/mês • 2 Telas",
+  "heroBadge": "12 Meses por R$300 • Equivale a R$25,00/mês • 2 Telas",
   "heroTitleStart": "IPTV Plano Anual:",
-  "heroTitleHighlight": "1 ano inteiro por R$280",
+  "heroTitleHighlight": "1 ano inteiro por R$300",
   "heroTitleEnd": "e preço travado sem reajuste",
-  "heroLead": "Economize R$140 no ano em comparação ao plano mensal. São 12 meses de 35.000+ canais em 4K, filmes, séries e futebol com 2 telas simultâneas, e você testa 4 horas grátis antes.",
+  "heroLead": "Economize R$120 no ano em comparação ao plano mensal. São 12 meses de 35.000+ canais em 4K, filmes, séries e futebol com 2 telas simultâneas, e você testa 4 horas grátis antes.",
   "heroPrimaryCta": "Testar Grátis Antes",
   "heroSecondaryCta": "Garantir Plano Anual",
   "heroAlt": "Cinema em casa premium para toda a família, IPTV Plano Anual",
   "heroSpecs": [
     {
       "label": "Custo Mensal",
-      "value": "R$23,33",
+      "value": "R$25,00",
       "detail": "Economia de 33% vs plano mensal"
     },
     {
       "label": "Total Anual",
-      "value": "R$280",
+      "value": "R$300",
       "detail": "12 meses sem reajustes"
     },
     {
@@ -54,7 +54,7 @@ export const SITE: SiteConfig = {
     {
       "icon": "sparkles",
       "title": "Economia real de R$140/ano",
-      "desc": "12 meses no mensal sairiam por R$420; no plano anual você paga R$280, apenas R$23,33 por mês."
+      "desc": "12 meses no mensal sairiam por R$420; no plano anual você paga R$300, apenas R$25,00 por mês."
     },
     {
       "icon": "layers",
@@ -94,7 +94,7 @@ export const SITE: SiteConfig = {
     {
       "label": "Trimestral (3 meses)",
       "value": "R$30,00/mês",
-      "detail": "R$90 por trimestre, economiza R$15 a cada 3 meses."
+      "detail": "R$100 por trimestre, economiza R$15 a cada 3 meses."
     },
     {
       "label": "Semestral (6 meses)",
@@ -103,13 +103,13 @@ export const SITE: SiteConfig = {
     },
     {
       "label": "Anual (12 meses)",
-      "value": "R$23,33/mês",
-      "detail": "R$280 no ano, economia máxima de R$140 e 12 meses sem preocupação."
+      "value": "R$25,00/mês",
+      "detail": "R$300 no ano, economia máxima de R$140 e 12 meses sem preocupação."
     }
   ],
   "plansEyebrow": "Todos os ciclos disponíveis",
   "plansTitle": "Compare e escolha o plano anual ou menor",
-  "plansDescription": "O catálogo e as 2 telas são idênticos em todos os ciclos; no anual o custo por mês cai para R$23,33.",
+  "plansDescription": "O catálogo e as 2 telas são idênticos em todos os ciclos; no anual o custo por mês cai para R$25,00.",
   "planFeatures": [
     "35.000+ Canais ao vivo",
     "Filmes e Séries atualizados",
@@ -135,7 +135,7 @@ export const SITE: SiteConfig = {
     {
       "id": "trimestral",
       "name": "Trimestral",
-      "price": "R$90",
+      "price": "R$100",
       "period": "3 meses de acesso",
       "note": "Equivale a R$30,00/mês",
       "keyword": "Plano Trimestral Anual IPTV",
@@ -153,12 +153,12 @@ export const SITE: SiteConfig = {
     {
       "id": "anual",
       "name": "Anual",
-      "price": "R$280",
+      "price": "R$300",
       "period": "12 meses de acesso",
-      "note": "Equivale a R$23,33/mês",
+      "note": "Equivale a R$25,00/mês",
       "keyword": "Plano Anual Anual IPTV",
       "featured": true,
-      "badge": "Economize R$140"
+      "badge": "Economize R$120"
     }
   ],
   "stepsEyebrow": "Como assinar o Anual",
@@ -171,7 +171,7 @@ export const SITE: SiteConfig = {
     },
     {
       "n": "02",
-      "title": "Garanta por R$280",
+      "title": "Garanta por R$300",
       "desc": "Pague via Pix ou cartão no WhatsApp com confirmação rápida."
     },
     {
@@ -189,7 +189,7 @@ export const SITE: SiteConfig = {
     {
       "n": "02",
       "title": "Compare Mensal vs Anual",
-      "desc": "Veja que o Anual cai de R$35 para R$23,33/mês, economizando R$140 no ano."
+      "desc": "Veja que o Anual cai de R$35 para R$25,00/mês, economizando R$140 no ano."
     },
     {
       "n": "03",
@@ -212,16 +212,16 @@ export const SITE: SiteConfig = {
       "desc": "Qualquer dúvida ou troca de dispositivo é resolvida pelo mesmo WhatsApp."
     }
   ],
-  "ctaTitleStart": "Economize R$140 com o",
+  "ctaTitleStart": "Economize R$120 com o",
   "ctaTitleHighlight": "IPTV Plano Anual",
-  "ctaDescription": "Teste 4 horas grátis agora pelo WhatsApp e feche 12 meses pagando o equivalente a R$23,33/mês.",
+  "ctaDescription": "Teste 4 horas grátis agora pelo WhatsApp e feche 12 meses pagando o equivalente a R$25,00/mês.",
   "ctaPrimaryLabel": "Testar antes de Assinar",
   "ctaSecondaryLabel": "Quero o Plano Anual",
   "homeFaqTitle": "Perguntas frequentes sobre o Plano Anual",
   "homeFaq": [
     {
       "q": "Quanto custa o plano anual de IPTV?",
-      "a": "O plano anual custa R$280 por 12 meses completos, o equivalente a R$23,33 por mês (economia de R$140 frente ao plano mensal de R$35)."
+      "a": "O plano anual custa R$300 por 12 meses completos, o equivalente a R$25,00 por mês (economia de R$120 frente ao plano mensal de R$35)."
     },
     {
       "q": "Posso testar antes de fechar 1 ano inteiro?",
@@ -251,7 +251,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "Posso começar pelo mensal e depois mudar para o anual?",
-      "a": "Com certeza! Muitos clientes começam pelo mensal de R$35 e na renovação migram para o anual de R$280."
+      "a": "Com certeza! Muitos clientes começam pelo mensal de R$35 e na renovação migram para o anual de R$300."
     },
     {
       "q": "O catálogo recebe novos filmes e séries durante o ano?",
@@ -268,8 +268,8 @@ export const SITE: SiteConfig = {
   "testeDescription": "Ninguém assina 12 meses no escuro: faça seu teste grátis sem cartão pelo WhatsApp primeiro.",
   "testeIncludes": [
     "Teste de 4 horas completo sem compromisso",
-    "Plano Anual por R$280 (apenas R$23,33/mês)",
-    "Economia de R$140 em relação a 12 meses avulsos",
+    "Plano Anual por R$300 (apenas R$25,00/mês)",
+    "Economia de R$120 em relação a 12 meses avulsos",
     "2 telas simultâneas para toda a família",
     "Suporte humano garantido durante os 12 meses",
     "Pix ou cartão de crédito pelo WhatsApp"
@@ -277,9 +277,9 @@ export const SITE: SiteConfig = {
   "testeSteps": [
     "Peça o teste de 4 horas no WhatsApp sem informar cartão.",
     "Valide canais, filmes 4K e futebol na sua TV ou TV Box.",
-    "Se aprovar, garanta 12 meses completos por R$280."
+    "Se aprovar, garanta 12 meses completos por R$300."
   ],
-  "footerSummary": "Anual IPTV oferece planos de 12 meses por R$280 (R$23,33/mês) com 35.000+ canais em 4K, 2 telas simultâneas, suporte humano e teste grátis prévio.",
+  "footerSummary": "Anual IPTV oferece planos de 12 meses por R$300 (R$25,00/mês) com 35.000+ canais em 4K, 2 telas simultâneas, suporte humano e teste grátis prévio.",
   "legalNotice": "O plano anual tem vigência de 12 meses sem renovação automática forçada. Recomendamos realizar o teste gratuito prévio de 4 horas.",
   "extraPages": [
     {
@@ -287,19 +287,19 @@ export const SITE: SiteConfig = {
       "label": "Iptv Anual Vale A Pena",
       "title": "IPTV anual vale a pena?",
       "seoTitle": "IPTV anual vale a pena? | Anual IPTV",
-      "description": "IPTV anual vale a pena? Análise honesta: economia de R$140, quando vale, quando não vale e o papel do teste grátis na decisão.",
+      "description": "IPTV anual vale a pena? Análise honesta: economia de R$120, quando vale, quando não vale e o papel do teste grátis na decisão.",
       "lead": "Resposta curta: vale a pena para quem já testou e aprovou o serviço. Resposta longa: depende do teste, da sua rotina e do que você perguntar antes de fechar.",
       "keyword": "iptv anual vale a pena",
       "blocks": [
         {
           "heading": "Quando vale a pena",
           "paragraphs": [
-            "Nesses casos, a economia de R$140 em relação a 12 meses no mensal é real, e a comodidade também conta."
+            "Nesses casos, a economia de R$120 em relação a 12 meses no mensal é real, e a comodidade também conta."
           ],
           "bullets": [
             "Você já fez o teste grátis e aprovou a grade, a qualidade e a estabilidade",
             "Você assiste TV todos os dias — ou a casa inteira assiste",
-            "Você quer o menor custo mensal: cerca de R$23,33 por mês",
+            "Você quer o menor custo mensal: cerca de R$25,00 por mês",
             "Você prefere resolver a assinatura do ano de uma vez, sem vencimento mensal"
           ]
         },
@@ -318,7 +318,7 @@ export const SITE: SiteConfig = {
         {
           "heading": "A conta que importa",
           "paragraphs": [
-            "Compare o anual não com o preço do mensal, mas com o valor que você tira do serviço: se você assiste todos os dias, R$23,33 por mês é pouco para a TV do ano inteiro. Se você assiste raramente, até o mensal pode ser demais — e o teste grátis vai mostrar isso antes de você gastar qualquer coisa."
+            "Compare o anual não com o preço do mensal, mas com o valor que você tira do serviço: se você assiste todos os dias, R$25,00 por mês é pouco para a TV do ano inteiro. Se você assiste raramente, até o mensal pode ser demais — e o teste grátis vai mostrar isso antes de você gastar qualquer coisa."
           ],
           "bullets": []
         },
@@ -342,7 +342,7 @@ export const SITE: SiteConfig = {
       "faq": [
         {
           "q": "Quando vale a pena em Anual IPTV?",
-          "a": "Nesses casos, a economia de R$140 em relação a 12 meses no mensal é real, e a comodidade também conta."
+          "a": "Nesses casos, a economia de R$120 em relação a 12 meses no mensal é real, e a comodidade também conta."
         },
         {
           "q": "Quando não vale a pena em Anual IPTV?",
@@ -350,7 +350,7 @@ export const SITE: SiteConfig = {
         },
         {
           "q": "A conta que importa em Anual IPTV?",
-          "a": "Compare o anual não com o preço do mensal, mas com o valor que você tira do serviço: se você assiste todos os dias, R$23,33 por mês é pouco para a TV do ano inteiro. Se você assiste raramente, até o mensal pode ser demais — e o teste grátis vai mostrar isso antes de você gastar q"
+          "a": "Compare o anual não com o preço do mensal, mas com o valor que você tira do serviço: se você assiste todos os dias, R$25,00 por mês é pouco para a TV do ano inteiro. Se você assiste raramente, até o mensal pode ser demais — e o teste grátis vai mostrar isso antes de você gastar q"
         }
       ]
     },
@@ -359,8 +359,8 @@ export const SITE: SiteConfig = {
       "label": "Iptv Plano Anual Vs Mensal",
       "title": "IPTV plano anual vs mensal",
       "seoTitle": "IPTV plano anual vs mensal | Anual IPTV",
-      "description": "IPTV plano anual vs mensal: compare R$280 por 12 meses com R$35 por mês, veja a economia de R$140 e descubra qual vale mais para você.",
-      "lead": "Anual: R$280 por 12 meses, cerca de R$23,33 por mês. Mensal: R$35 por mês, R$420 em 12 meses. A diferença é de R$140 no ano — e a escolha depende de você já ter testado o serviço.",
+      "description": "IPTV plano anual vs mensal: compare R$300 por 12 meses com R$35 por mês, veja a economia de R$120 e descubra qual vale mais para você.",
+      "lead": "Anual: R$300 por 12 meses, cerca de R$25,00 por mês. Mensal: R$35 por mês, R$420 em 12 meses. A diferença é de R$140 no ano — e a escolha depende de você já ter testado o serviço.",
       "keyword": "iptv plano anual vs mensal",
       "blocks": [
         {
@@ -380,7 +380,7 @@ export const SITE: SiteConfig = {
         {
           "heading": "E o meio-termo?",
           "paragraphs": [
-            "O trimestral (R$90, R$30 por mês) e o semestral (R$170, R$28,33 por mês) ficam entre os dois: economia parcial com compromisso parcial. Para quem aprovou o teste mas ainda não quer fechar 12 meses, são o caminho natural."
+            "O trimestral (R$100, R$ 33,33 por mês) e o semestral (R$170, R$28,33 por mês) ficam entre os dois: economia parcial com compromisso parcial. Para quem aprovou o teste mas ainda não quer fechar 12 meses, são o caminho natural."
           ],
           "bullets": []
         },
@@ -412,7 +412,7 @@ export const SITE: SiteConfig = {
         },
         {
           "q": "E o meio-termo em Anual IPTV?",
-          "a": "O trimestral (R$90, R$30 por mês) e o semestral (R$170, R$28,33 por mês) ficam entre os dois: economia parcial com compromisso parcial. Para quem aprovou o teste mas ainda não quer fechar 12 meses, são o caminho natural."
+          "a": "O trimestral (R$100, R$ 33,33 por mês) e o semestral (R$170, R$28,33 por mês) ficam entre os dois: economia parcial com compromisso parcial. Para quem aprovou o teste mas ainda não quer fechar 12 meses, são o caminho natural."
         }
       ]
     }
