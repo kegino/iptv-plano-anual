@@ -28,7 +28,7 @@ export const POSTS: BlogPost[] = [
       "id": "passo1",
       "heading": "Passo 1 — Faça o teste grátis",
       "paragraphs": [
-        "Antes de assinar qualquer coisa, faça o teste grátis de 5 horas: chame no WhatsApp, peça o teste e receba os dados de acesso — usuário, senha e servidor. Instale o app no aparelho que você mais usa e assista nos seus horários, nos seus canais e, de preferência, durante um jogo ao vivo.",
+        "Antes de assinar qualquer coisa, faça o teste grátis de 4 horas: chame no WhatsApp, peça o teste e receba os dados de acesso — usuário, senha e servidor. Instale o app no aparelho que você mais usa e assista nos seus horários, nos seus canais e, de preferência, durante um jogo ao vivo.",
         "O teste é a única forma honesta de avaliar 12 meses de serviço em poucas horas. Se o teste for bom, siga para o passo 2. Se deixar dúvidas, pare aqui: o mensal por R$35 é a escolha mais segura. O guia de como escolher o plano anual de IPTV detalha o que avaliar."
       ],
       "bullets": []
@@ -83,15 +83,15 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre como assinar o plano anual de iptv passo a passo funciona com Anual IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Passo 1 — Faça o teste grátis?",
-      "a": "Antes de assinar qualquer coisa, faça o teste grátis de 5 horas: chame no WhatsApp, peça o teste e receba os dados de acesso — usuário, senha e servidor. Instale o app no aparelho que você mais usa e assista nos seus horários, nos seus canais e, de preferência..."
+      "a": "Antes de assinar qualquer coisa, faça o teste grátis de 4 horas: chame no WhatsApp, peça o teste e receba os dados de acesso — usuário, senha e servidor. Instale o app no aparelho que você mais usa e assista nos seus horários, nos seus canais e, de preferência..."
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -152,7 +152,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre como escolher o plano anual de iptv sem errar funciona com Anual IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Passo 1: o teste?",
@@ -160,7 +160,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -223,7 +223,7 @@ export const POSTS: BlogPost[] = [
         "Seguindo esses passos, o desconto é real e a compra é segura. E se o teste deixar dúvidas, o mensal por R$35 é a escolha certa — sem pressa e sem arrependimento."
       ],
       "bullets": [
-        "Faça o teste grátis de 5 horas e aprove o serviço nos seus horários.",
+        "Faça o teste grátis de 4 horas e aprove o serviço nos seus horários.",
         "Confirme o valor do anual no WhatsApp: R$280 por 12 meses.",
         "Pergunte sobre renovação e cancelamento antes de pagar: As condições de renovação devem ser confirmadas no WhatsApp antes de assinar. Para cancelamento ou troca de plano, fale no WhatsApp antes de assinar.",
         "Assine pelo canal oficial e guarde o comprovante."
@@ -243,7 +243,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre desconto no plano anual de iptv funciona com Anual IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Os preços oficiais — e a conta do desconto?",
@@ -251,7 +251,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -272,7 +272,7 @@ export const POSTS: BlogPost[] = [
       "id": "pedir",
       "heading": "Como pedir o teste grátis",
       "paragraphs": [
-        "Pedir o teste grátis é simples: chame no WhatsApp, informe que quer testar antes do plano anual e receba os dados de acesso — usuário, senha e servidor. Não precisa de cartão nem de cadastro longo: o teste é de 5 horas, e os dados chegam na conversa.",
+        "Pedir o teste grátis é simples: chame no WhatsApp, informe que quer testar antes do plano anual e receba os dados de acesso — usuário, senha e servidor. Não precisa de cartão nem de cadastro longo: o teste é de 4 horas, e os dados chegam na conversa.",
         "Recebidos os dados, instale o app no aparelho que você mais usa — Smart TV, TV Box, celular ou computador — e entre com o login. O guia de como escolher o plano anual de IPTV detalha a instalação. Guarde os dados num lugar seguro: você vai usá-los durante todo o teste."
       ],
       "bullets": []
@@ -308,7 +308,7 @@ export const POSTS: BlogPost[] = [
       "id": "limites",
       "heading": "O que o teste não mostra",
       "paragraphs": [
-        "O teste de 5 horas mostra muito, mas não mostra tudo: ele não mostra como o serviço se comporta num mês inteiro, nem como é a renovação ao fim dos 12 meses. Por isso, antes de fechar, pergunte no WhatsApp: como funciona a renovação? O que acontece se eu quiser cancelar? As condições de renovação devem ser confirmadas no WhatsApp antes de assinar. Para cancelamento ou troca de plano, fale no WhatsApp antes de assinar.",
+        "O teste de 4 horas mostra muito, mas não mostra tudo: ele não mostra como o serviço se comporta num mês inteiro, nem como é a renovação ao fim dos 12 meses. Por isso, antes de fechar, pergunte no WhatsApp: como funciona a renovação? O que acontece se eu quiser cancelar? As condições de renovação devem ser confirmadas no WhatsApp antes de assinar. Para cancelamento ou troca de plano, fale no WhatsApp antes de assinar.",
         "Anote as respostas. Um serviço bom responde com clareza; respostas vagas são um sinal de alerta. E lembre-se: IPTV é uma tecnologia legal — o que não é legal é vender acesso a canais pagos sem licença, e nenhum teste sério promete isso."
       ],
       "bullets": []
@@ -317,7 +317,7 @@ export const POSTS: BlogPost[] = [
       "id": "faq",
       "heading": "Perguntas frequentes",
       "paragraphs": [
-        "O teste grátis é mesmo grátis? Sim: 5 horas, sem cartão. Você recebe os dados de acesso no WhatsApp e testa no seu aparelho.",
+        "O teste grátis é mesmo grátis? Sim: 4 horas, sem cartão. Você recebe os dados de acesso no WhatsApp e testa no seu aparelho.",
         "Posso testar em mais de um aparelho? Sim, com os mesmos dados de acesso. São 2 telas simultâneas em todos os planos. Confirme no WhatsApp antes de assinar.",
         "Se eu gostar, o acesso do teste vira assinatura? Não automaticamente: depois do teste, você escolhe o plano no WhatsApp e recebe as instruções de ativação."
       ],
@@ -327,15 +327,15 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre iptv anual com teste grátis funciona com Anual IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Como pedir o teste grátis?",
-      "a": "Pedir o teste grátis é simples: chame no WhatsApp, informe que quer testar antes do plano anual e receba os dados de acesso — usuário, senha e servidor. Não precisa de cartão nem de cadastro longo: o teste é de 5 horas, e os dados chegam na conversa."
+      "a": "Pedir o teste grátis é simples: chame no WhatsApp, informe que quer testar antes do plano anual e receba os dados de acesso — usuário, senha e servidor. Não precisa de cartão nem de cadastro longo: o teste é de 4 horas, e os dados chegam na conversa."
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -379,7 +379,7 @@ export const POSTS: BlogPost[] = [
       "heading": "Como funciona em cada aparelho",
       "paragraphs": [
         "O mesmo acesso funciona em Smart TV, TV Box, celular e computador: basta instalar o player em cada aparelho e entrar com os mesmos dados — usuário, senha e servidor. A qualidade pode ser ajustada por aparelho: 4K na TV da sala, Full HD no celular, por exemplo.",
-        "Durante o teste grátis de 5 horas, teste em todos os aparelhos que a casa vai usar — e, se possível, ao mesmo tempo. É o teste que mostra se o limite de telas atende à casa: se a segunda tela travar ou for bloqueada, você descobre antes de assinar."
+        "Durante o teste grátis de 4 horas, teste em todos os aparelhos que a casa vai usar — e, se possível, ao mesmo tempo. É o teste que mostra se o limite de telas atende à casa: se a segunda tela travar ou for bloqueada, você descobre antes de assinar."
       ],
       "bullets": []
     },
@@ -415,7 +415,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre plano anual de iptv em mais de um aparelho funciona com Anual IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Telas simultâneas: o que isso significa?",
@@ -423,7 +423,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -487,7 +487,7 @@ export const POSTS: BlogPost[] = [
       "id": "decisao",
       "heading": "A decisão depois do teste",
       "paragraphs": [
-        "Faça o teste grátis de 5 horas e avalie nos seus horários: se o teste for bom e o uso for diário, o anual é a decisão certa. Se o teste for bom mas a rotina for incerta, o semestral é o meio-termo. Se o teste deixar dúvidas, o mensal por R$35 é a escolha segura.",
+        "Faça o teste grátis de 4 horas e avalie nos seus horários: se o teste for bom e o uso for diário, o anual é a decisão certa. Se o teste for bom mas a rotina for incerta, o semestral é o meio-termo. Se o teste deixar dúvidas, o mensal por R$35 é a escolha segura.",
         "Antes de fechar qualquer um dos dois, pergunte no WhatsApp sobre renovação e cancelamento: As condições de renovação devem ser confirmadas no WhatsApp antes de assinar. Para cancelamento ou troca de plano, fale no WhatsApp antes de assinar. E veja os detalhes na página de planos."
       ],
       "bullets": []
@@ -506,7 +506,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre iptv anual ou semestral funciona com Anual IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Os preços lado a lado?",
@@ -514,7 +514,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -575,7 +575,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre iptv anual vs mensal funciona com Anual IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Os números?",
@@ -583,7 +583,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -614,7 +614,7 @@ export const POSTS: BlogPost[] = [
       "heading": "Grade para todas as idades",
       "paragraphs": [
         "Na casa com criança, torcedor e noveleiro, a TV nunca descansa — e o plano precisa atender todo mundo. Durante o teste grátis, cada um deve testar o seu conteúdo: desenhos para as crianças, novela para quem acompanha, futebol ao vivo para o torcedor e filmes e séries para a noite.",
-        "Se algum perfil da casa não encontrar o que assiste, o plano não serve — por mais barato que seja. O teste existe para isso: peça o teste grátis de 5 horas e deixe cada um avaliar o seu conteúdo, no seu aparelho e no seu horário."
+        "Se algum perfil da casa não encontrar o que assiste, o plano não serve — por mais barato que seja. O teste existe para isso: peça o teste grátis de 4 horas e deixe cada um avaliar o seu conteúdo, no seu aparelho e no seu horário."
       ],
       "bullets": []
     },
@@ -659,7 +659,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre iptv plano anual para a família funciona com Anual IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Custo por pessoa: a conta da família?",
@@ -667,7 +667,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -716,7 +716,7 @@ export const POSTS: BlogPost[] = [
       "heading": "A economia real — e o que ela exige",
       "paragraphs": [
         "A economia do anual é de R$140 no ano contra o mensal — mas ela exige compromisso: 12 meses do mesmo serviço. Se você parar de usar no sexto mês, a economia vira prejuízo: R$280 pagos por seis meses de uso, contra R$210 que seis meses no mensal custariam.",
-        "Por isso, a regra é: só feche o anual depois do teste. Peça o teste grátis de 5 horas, assista nos seus horários, nos seus canais e no seu aparelho — e, se o teste aprovar, feche o anual tranquilo. A economia é real, mas só para quem usa."
+        "Por isso, a regra é: só feche o anual depois do teste. Peça o teste grátis de 4 horas, assista nos seus horários, nos seus canais e no seu aparelho — e, se o teste aprovar, feche o anual tranquilo. A economia é real, mas só para quem usa."
       ],
       "bullets": []
     },
@@ -743,7 +743,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre iptv plano anual vale a pena? a conta completa funciona com Anual IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre A conta: quanto custa o ano em cada plano?",
@@ -751,7 +751,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },
@@ -831,7 +831,7 @@ export const POSTS: BlogPost[] = [
   "faq": [
     {
       "q": "Este guia sobre renovação do plano anual iptv funciona com Anual IPTV?",
-      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 5 horas de teste grátis."
+      "a": "Sim. Todos os passos e configurações descritos funcionam com os dados Xtream e M3U enviados por Anual IPTV, e você pode validar antes com 4 horas de teste grátis."
     },
     {
       "q": "Qual o ponto principal sobre Quando vence: como saber a data?",
@@ -839,7 +839,7 @@ export const POSTS: BlogPost[] = [
     },
     {
       "q": "Posso testar grátis antes de assinar Anual IPTV?",
-      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 5 horas sem cartão e sem compromisso."
+      "a": "Sim! Basta clicar em Fazer Teste Grátis e falar no WhatsApp para receber 4 horas sem cartão e sem compromisso."
     }
   ]
 },

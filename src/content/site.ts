@@ -8,7 +8,7 @@ export const SITE: SiteConfig = {
   "shortName": "AnualIPTV",
   "tagline": "IPTV Plano Anual por R$280 (R$23,33/mês) com 2 telas e garantia de teste",
   "homeTitle": "IPTV Plano Anual: 12 Meses por R$280 (R$23,33/mês)",
-  "homeDescription": "IPTV plano anual por R$280 (12 meses a R$23,33/mês) com 35.000+ canais em 4K, 2 telas simultâneas e teste grátis de 5 horas pelo WhatsApp.",
+  "homeDescription": "IPTV plano anual por R$280 (12 meses a R$23,33/mês) com 35.000+ canais em 4K, 2 telas simultâneas e teste grátis de 4 horas pelo WhatsApp.",
   "themeColor": "#09101f",
   "layoutVariant": "centered",
   "whatsappPhone": "5562982658713",
@@ -18,7 +18,7 @@ export const SITE: SiteConfig = {
   "heroTitleStart": "IPTV Plano Anual:",
   "heroTitleHighlight": "1 ano inteiro por R$280",
   "heroTitleEnd": "e preço travado sem reajuste",
-  "heroLead": "Economize R$140 no ano em comparação ao plano mensal. São 12 meses de 35.000+ canais em 4K, filmes, séries e futebol com 2 telas simultâneas, e você testa 5 horas grátis antes.",
+  "heroLead": "Economize R$140 no ano em comparação ao plano mensal. São 12 meses de 35.000+ canais em 4K, filmes, séries e futebol com 2 telas simultâneas, e você testa 4 horas grátis antes.",
   "heroPrimaryCta": "Testar Grátis Antes",
   "heroSecondaryCta": "Garantir Plano Anual",
   "heroAlt": "Cinema em casa premium para toda a família, IPTV Plano Anual",
@@ -40,7 +40,7 @@ export const SITE: SiteConfig = {
     },
     {
       "label": "Teste Prévio",
-      "value": "5h Grátis",
+      "value": "4h Grátis",
       "detail": "Valide tudo antes de assinar"
     }
   ],
@@ -166,7 +166,7 @@ export const SITE: SiteConfig = {
   "steps": [
     {
       "n": "01",
-      "title": "Teste 5 horas grátis",
+      "title": "Teste 4 horas grátis",
       "desc": "Comprove a qualidade 4K na sua TV antes de investir no pacote de 12 meses."
     },
     {
@@ -183,7 +183,7 @@ export const SITE: SiteConfig = {
   "fullSteps": [
     {
       "n": "01",
-      "title": "Solicite seu teste grátis de 5h",
+      "title": "Solicite seu teste grátis de 4h",
       "desc": "Valide estabilidade, grade de canais e filmes em 4K na sua internet sem custo."
     },
     {
@@ -214,7 +214,7 @@ export const SITE: SiteConfig = {
   ],
   "ctaTitleStart": "Economize R$140 com o",
   "ctaTitleHighlight": "IPTV Plano Anual",
-  "ctaDescription": "Teste 5 horas grátis agora pelo WhatsApp e feche 12 meses pagando o equivalente a R$23,33/mês.",
+  "ctaDescription": "Teste 4 horas grátis agora pelo WhatsApp e feche 12 meses pagando o equivalente a R$23,33/mês.",
   "ctaPrimaryLabel": "Testar antes de Assinar",
   "ctaSecondaryLabel": "Quero o Plano Anual",
   "homeFaqTitle": "Perguntas frequentes sobre o Plano Anual",
@@ -225,7 +225,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "Posso testar antes de fechar 1 ano inteiro?",
-      "a": "Sim! Liberamos um teste grátis de 5 horas sem cartão justamente para você aprovar a qualidade antes de assinar o anual."
+      "a": "Sim! Liberamos um teste grátis de 4 horas sem cartão justamente para você aprovar a qualidade antes de assinar o anual."
     },
     {
       "q": "O plano anual inclui quantas telas?",
@@ -263,11 +263,11 @@ export const SITE: SiteConfig = {
     }
   ],
   "testeEyebrow": "Teste antes do Anual",
-  "testeTitleStart": "Comprove a qualidade por 5h antes de",
+  "testeTitleStart": "Comprove a qualidade por 4h antes de",
   "testeTitleHighlight": "fechar seu ano inteiro",
   "testeDescription": "Ninguém assina 12 meses no escuro: faça seu teste grátis sem cartão pelo WhatsApp primeiro.",
   "testeIncludes": [
-    "Teste de 5 horas completo sem compromisso",
+    "Teste de 4 horas completo sem compromisso",
     "Plano Anual por R$280 (apenas R$23,33/mês)",
     "Economia de R$140 em relação a 12 meses avulsos",
     "2 telas simultâneas para toda a família",
@@ -275,12 +275,12 @@ export const SITE: SiteConfig = {
     "Pix ou cartão de crédito pelo WhatsApp"
   ],
   "testeSteps": [
-    "Peça o teste de 5 horas no WhatsApp sem informar cartão.",
+    "Peça o teste de 4 horas no WhatsApp sem informar cartão.",
     "Valide canais, filmes 4K e futebol na sua TV ou TV Box.",
     "Se aprovar, garanta 12 meses completos por R$280."
   ],
   "footerSummary": "Anual IPTV oferece planos de 12 meses por R$280 (R$23,33/mês) com 35.000+ canais em 4K, 2 telas simultâneas, suporte humano e teste grátis prévio.",
-  "legalNotice": "O plano anual tem vigência de 12 meses sem renovação automática forçada. Recomendamos realizar o teste gratuito prévio de 5 horas.",
+  "legalNotice": "O plano anual tem vigência de 12 meses sem renovação automática forçada. Recomendamos realizar o teste gratuito prévio de 4 horas.",
   "extraPages": [
     {
       "slug": "iptv-anual-vale-a-pena",
