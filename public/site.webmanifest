@@ -1,7 +1,7 @@
 {
   "name": "Anual IPTV",
   "short_name": "AnualIPTV",
-  "description": "IPTV Plano Anual por R$280 (R$23,33/mês) com 2 telas e garantia de teste",
+  "description": "IPTV Plano Anual por R$300 (R$25,00/mês) com 2 telas e teste grátis de 4 horas",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#09101f",

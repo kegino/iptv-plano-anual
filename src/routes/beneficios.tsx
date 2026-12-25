@@ -24,6 +24,7 @@ function BeneficiosPage() {
       </div>
       <section className="container-page pb-20">
         <SectionHeading
+          as="h1"
           eyebrow={SITE.benefitsEyebrow}
           title={
             <>
@@ -48,7 +49,7 @@ function BeneficiosPage() {
         <div className="mt-14 rounded-xl border border-white/10 bg-card p-8 flex flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
           <div>
             <h2 className="font-display text-2xl font-bold">Teste antes de assinar</h2>
-            <p className="mt-1.5 text-sm text-muted-foreground">Sem cadastro de cartão. A liberação é feita pelo WhatsApp em minutos.</p>
+            <p className="mt-1.5 text-sm text-muted-foreground">Sem cadastro de cartão. A liberação é feita pelo WhatsApp.</p>
           </div>
           <WhatsAppButton keyword={SITE.whatsappDefaultKeyword} label="Solicitar Teste Grátis" variant="whatsapp" size="lg" />
         </div>

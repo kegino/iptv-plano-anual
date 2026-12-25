@@ -27,6 +27,7 @@ function TestePage() {
         <div className="grid gap-10 lg:grid-cols-2 lg:items-start">
           <div>
             <SectionHeading
+          as="h1"
               eyebrow={SITE.testeEyebrow}
               title={<>{SITE.testeTitleStart} <span className="text-primary">{SITE.testeTitleHighlight}</span></>}
               description={SITE.testeDescription}

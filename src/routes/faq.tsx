@@ -41,6 +41,7 @@ function FaqPage() {
       </div>
       <section className="container-page pb-20">
         <SectionHeading
+          as="h1"
           eyebrow={`FAQ ${SITE.brandName}`}
           title={<>Perguntas <span className="text-primary">frequentes</span></>}
           description={`Respostas diretas sobre instalação, planos, pagamento e suporte em ${SITE.brandName}.`}

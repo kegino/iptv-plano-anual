@@ -6,9 +6,9 @@ export const SITE: SiteConfig = {
   "siteUrl": "https://iptvplanoanual.site",
   "brandName": "Anual IPTV",
   "shortName": "AnualIPTV",
-  "tagline": "IPTV Plano Anual por R$300 (R$25,00/mês) com 2 telas e garantia de teste",
+  "tagline": "IPTV Plano Anual por R$300 (R$25,00/mês) com 2 telas e teste grátis de 4 horas",
   "homeTitle": "IPTV Plano Anual: 12 Meses por R$300 (R$25,00/mês)",
-  "homeDescription": "IPTV plano anual por R$300 (12 meses a R$25,00/mês) com 35.000+ canais em 4K, 2 telas simultâneas e teste grátis de 4 horas pelo WhatsApp.",
+  "homeDescription": "IPTV plano anual por R$300 (12 meses a R$25,00/mês) com mais de 35 mil canais e conteúdos em 4K, 2 telas simultâneas e teste grátis de 4 horas pelo WhatsApp.",
   "themeColor": "#09101f",
   "layoutVariant": "centered",
   "whatsappPhone": "5562982658713",
@@ -18,7 +18,7 @@ export const SITE: SiteConfig = {
   "heroTitleStart": "IPTV Plano Anual:",
   "heroTitleHighlight": "1 ano inteiro por R$300",
   "heroTitleEnd": "e preço travado sem reajuste",
-  "heroLead": "Economize R$120 no ano em comparação ao plano mensal. São 12 meses de 35.000+ canais em 4K, filmes, séries e futebol com 2 telas simultâneas, e você testa 4 horas grátis antes.",
+  "heroLead": "Economize R$120 no ano em comparação ao plano mensal. São 12 meses com mais de 35 mil canais e conteúdos em 4K, filmes, séries e futebol com 2 telas simultâneas, e você testa 4 horas grátis antes.",
   "heroPrimaryCta": "Testar Grátis Antes",
   "heroSecondaryCta": "Garantir Plano Anual",
   "heroAlt": "Cinema em casa premium para toda a família, IPTV Plano Anual",
@@ -44,16 +44,14 @@ export const SITE: SiteConfig = {
       "detail": "Valide tudo antes de assinar"
     }
   ],
-  "ratingCount": "6.500",
-  "reviewCount": "6540",
   "benefitsEyebrow": "Vantagens do Plano Anual",
   "benefitsTitleStart": "Pague menos por mês e",
   "benefitsTitleHighlight": "esqueça boletos mensais",
-  "benefitsDescription": "Ideal para quem já conhece IPTV ou quer estabilidade garantida o ano todo pagando muito menos.",
+  "benefitsDescription": "Ideal para quem já conhece IPTV ou quer assistir o ano todo, feito para assistir sem travar, dependendo da internet e do aparelho, pagando muito menos.",
   "benefits": [
     {
       "icon": "sparkles",
-      "title": "Economia real de R$140/ano",
+      "title": "Economia real de R$120/ano",
       "desc": "12 meses no mensal sairiam por R$420; no plano anual você paga R$300, apenas R$25,00 por mês."
     },
     {
@@ -68,18 +66,18 @@ export const SITE: SiteConfig = {
     },
     {
       "icon": "tv",
-      "title": "Catálogo sempre atualizado",
-      "desc": "Novos filmes, temporadas de séries e campeonatos entram automaticamente durante todo o ano."
+      "title": "Catálogo atualizado ao longo do ano",
+      "desc": "Novos filmes, temporadas de séries e campeonatos são adicionados ao catálogo ao longo do ano."
     },
     {
       "icon": "zap",
       "title": "Servidores H265 redundantes",
-      "desc": "Múltiplas rotas garantem continuidade e fluidez em jogos, estreias e feriados."
+      "desc": "Servidores H265, feito para assistir sem travar, dependendo da internet e do aparelho."
     },
     {
       "icon": "headphones",
       "title": "Suporte contínuo o ano todo",
-      "desc": "Trocou de Smart TV no meio do ano? Nosso suporte reconfigura tudo pelo WhatsApp na hora."
+      "desc": "Trocou de Smart TV no meio do ano? Nosso suporte ajuda a reconfigurar pelo WhatsApp."
     }
   ],
   "nicheEyebrow": "Comparativo Financeiro",
@@ -93,7 +91,7 @@ export const SITE: SiteConfig = {
     },
     {
       "label": "Trimestral (3 meses)",
-      "value": "R$30,00/mês",
+      "value": "R$33,33/mês",
       "detail": "R$100 por trimestre, economiza R$15 a cada 3 meses."
     },
     {
@@ -104,21 +102,21 @@ export const SITE: SiteConfig = {
     {
       "label": "Anual (12 meses)",
       "value": "R$25,00/mês",
-      "detail": "R$300 no ano, economia máxima de R$140 e 12 meses sem preocupação."
+      "detail": "R$300 no ano, economia máxima de R$120 e 12 meses sem preocupação."
     }
   ],
   "plansEyebrow": "Todos os ciclos disponíveis",
   "plansTitle": "Compare e escolha o plano anual ou menor",
   "plansDescription": "O catálogo e as 2 telas são idênticos em todos os ciclos; no anual o custo por mês cai para R$25,00.",
   "planFeatures": [
-    "35.000+ Canais ao vivo",
+    "Mais de 35 mil canais e conteúdos",
     "Filmes e Séries atualizados",
     "Qualidade 4K, Full HD, HD, SD",
     "2 telas simultâneas inclusas",
     "Futebol e Esportes ao vivo",
     "Desenhos, Novelas e Kids",
     "Conteúdos Legendados e Dublados",
-    "Servidores H265 sem travamentos",
+    "Feito para assistir sem travar, dependendo da internet e do aparelho",
     "Compatível M3U, Xtream, MAG, HLS",
     "Suporte humano no WhatsApp"
   ],
@@ -137,7 +135,7 @@ export const SITE: SiteConfig = {
       "name": "Trimestral",
       "price": "R$100",
       "period": "3 meses de acesso",
-      "note": "Equivale a R$30,00/mês",
+      "note": "Equivale a R$33,33/mês",
       "keyword": "Plano Trimestral Anual IPTV",
       "featured": false
     },
@@ -162,7 +160,7 @@ export const SITE: SiteConfig = {
     }
   ],
   "stepsEyebrow": "Como assinar o Anual",
-  "stepsTitle": "Do teste grátis ao 1 ano garantido em 3 passos",
+  "stepsTitle": "Do teste grátis ao plano de 1 ano em 3 passos",
   "steps": [
     {
       "n": "01",
@@ -177,7 +175,7 @@ export const SITE: SiteConfig = {
     {
       "n": "03",
       "title": "Assista o ano inteiro",
-      "desc": "12 meses de 35.000+ canais, esportes e cinema em 2 telas com suporte diário."
+      "desc": "12 meses com mais de 35 mil canais e conteúdos, esportes e cinema em 2 telas com suporte diário."
     }
   ],
   "fullSteps": [
@@ -189,7 +187,7 @@ export const SITE: SiteConfig = {
     {
       "n": "02",
       "title": "Compare Mensal vs Anual",
-      "desc": "Veja que o Anual cai de R$35 para R$25,00/mês, economizando R$140 no ano."
+      "desc": "Veja que o Anual cai de R$35 para R$25,00/mês, economizando R$120 no ano."
     },
     {
       "n": "03",
@@ -237,7 +235,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "Quais formas de pagamento aceitam no plano anual?",
-      "a": "Aceitamos Pix com liberação imediata e cartão de crédito, consulte condições diretamente pelo WhatsApp."
+      "a": "Aceitamos Pix e cartão de crédito, consulte condições diretamente pelo WhatsApp."
     },
     {
       "q": "O plano anual renova automaticamente depois de 12 meses?",
@@ -247,7 +245,7 @@ export const SITE: SiteConfig = {
   "extraFaq": [
     {
       "q": "Qual a diferença do conteúdo entre o plano Mensal e o Anual?",
-      "a": "O conteúdo é 100% idêntico (35.000+ canais, VOD 4K e 2 telas). A única diferença é a economia no valor mensal."
+      "a": "O conteúdo é o mesmo nos dois planos (mais de 35 mil canais e conteúdos, VOD e 2 telas). A única diferença é a economia no valor mensal."
     },
     {
       "q": "Posso começar pelo mensal e depois mudar para o anual?",
@@ -255,7 +253,7 @@ export const SITE: SiteConfig = {
     },
     {
       "q": "O catálogo recebe novos filmes e séries durante o ano?",
-      "a": "Sim, atualizações semanais de lançamentos e canais entram automaticamente sem custo extra."
+      "a": "Sim, lançamentos e canais são adicionados ao catálogo ao longo do período, sem custo extra."
     },
     {
       "q": "Qual a velocidade de internet necessária?",
@@ -271,7 +269,7 @@ export const SITE: SiteConfig = {
     "Plano Anual por R$300 (apenas R$25,00/mês)",
     "Economia de R$120 em relação a 12 meses avulsos",
     "2 telas simultâneas para toda a família",
-    "Suporte humano garantido durante os 12 meses",
+    "Suporte humano durante os 12 meses",
     "Pix ou cartão de crédito pelo WhatsApp"
   ],
   "testeSteps": [
@@ -279,7 +277,7 @@ export const SITE: SiteConfig = {
     "Valide canais, filmes 4K e futebol na sua TV ou TV Box.",
     "Se aprovar, garanta 12 meses completos por R$300."
   ],
-  "footerSummary": "Anual IPTV oferece planos de 12 meses por R$300 (R$25,00/mês) com 35.000+ canais em 4K, 2 telas simultâneas, suporte humano e teste grátis prévio.",
+  "footerSummary": "Anual IPTV oferece planos de 12 meses por R$300 (R$25,00/mês) com mais de 35 mil canais e conteúdos em 4K, 2 telas simultâneas, suporte humano e teste grátis prévio.",
   "legalNotice": "O plano anual tem vigência de 12 meses sem renovação automática forçada. Recomendamos realizar o teste gratuito prévio de 4 horas.",
   "extraPages": [
     {
@@ -334,7 +332,7 @@ export const SITE: SiteConfig = {
           "paragraphs": [
             "Peça o teste grátis no WhatsApp, aprove o serviço e assine o anual com o menor custo mensal.",
             "Falar no WhatsApp →",
-            "Atendimento pelo WhatsApp — 24 horas por dia, 7 dias por semana"
+            "Atendimento pelo WhatsApp"
           ],
           "bullets": []
         }
@@ -360,7 +358,7 @@ export const SITE: SiteConfig = {
       "title": "IPTV plano anual vs mensal",
       "seoTitle": "IPTV plano anual vs mensal | Anual IPTV",
       "description": "IPTV plano anual vs mensal: compare R$300 por 12 meses com R$35 por mês, veja a economia de R$120 e descubra qual vale mais para você.",
-      "lead": "Anual: R$300 por 12 meses, cerca de R$25,00 por mês. Mensal: R$35 por mês, R$420 em 12 meses. A diferença é de R$140 no ano — e a escolha depende de você já ter testado o serviço.",
+      "lead": "Anual: R$300 por 12 meses, cerca de R$25,00 por mês. Mensal: R$35 por mês, R$420 em 12 meses. A diferença é de R$120 no ano — e a escolha depende de você já ter testado o serviço.",
       "keyword": "iptv plano anual vs mensal",
       "blocks": [
         {
@@ -373,7 +371,7 @@ export const SITE: SiteConfig = {
         {
           "heading": "Quando o mensal ganha",
           "paragraphs": [
-            "O mensal ganha quando você ainda não testou, quando sua rotina muda com frequência ou quando prefere a liberdade de parar mês a mês. Ele custa R$140 a mais no ano, mas custa só R$35 na decisão — e a decisão é o que importa no começo."
+            "O mensal ganha quando você ainda não testou, quando sua rotina muda com frequência ou quando prefere a liberdade de parar mês a mês. Ele custa R$120 a mais no ano, mas custa só R$35 na decisão — e a decisão é o que importa no começo."
           ],
           "bullets": []
         },
@@ -396,7 +394,7 @@ export const SITE: SiteConfig = {
           "paragraphs": [
             "Peça o teste grátis no WhatsApp, aprove o serviço e assine o anual com o menor custo mensal.",
             "Falar no WhatsApp →",
-            "Atendimento pelo WhatsApp — 24 horas por dia, 7 dias por semana"
+            "Atendimento pelo WhatsApp"
           ],
           "bullets": []
         }
@@ -408,7 +406,7 @@ export const SITE: SiteConfig = {
         },
         {
           "q": "Quando o mensal ganha em Anual IPTV?",
-          "a": "O mensal ganha quando você ainda não testou, quando sua rotina muda com frequência ou quando prefere a liberdade de parar mês a mês. Ele custa R$140 a mais no ano, mas custa só R$35 na decisão — e a decisão é o que importa no começo."
+          "a": "O mensal ganha quando você ainda não testou, quando sua rotina muda com frequência ou quando prefere a liberdade de parar mês a mês. Ele custa R$120 a mais no ano, mas custa só R$35 na decisão — e a decisão é o que importa no começo."
         },
         {
           "q": "E o meio-termo em Anual IPTV?",

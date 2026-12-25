@@ -19,7 +19,7 @@ export const POSTS: BlogPost[] = [
   "description": "Como assinar o plano anual de IPTV passo a passo: teste grátis, escolha do plano, pagamento via Pix e ativação do acesso no seu aparelho.",
   "lead": "Assinar o plano anual de IPTV leva poucos minutos — mas a ordem certa evita erro: primeiro o teste, depois a escolha, depois o pagamento. Este guia mostra cada passo.",
   "imageAlt": "Como assinar o plano anual de IPTV passo a passo | Anual IPTV",
-  "date": "2026-11-28",
+  "date": "2026-12-25",
   "author": "Equipe Anual IPTV",
   "readTime": "4 min",
   "category": "Tutoriais",
@@ -103,7 +103,7 @@ export const POSTS: BlogPost[] = [
   "description": "Como escolher o plano anual de IPTV: teste grátis, estabilidade, aparelhos, suporte e as perguntas certas antes de fechar 12 meses.",
   "lead": "Fechar 12 meses de IPTV é uma decisão maior que assinar um mês — por isso o processo de escolha também é maior. Veja o passo a passo.",
   "imageAlt": "Como escolher o plano anual de IPTV sem errar | Anual IPTV",
-  "date": "2026-11-22",
+  "date": "2026-12-25",
   "author": "Equipe Anual IPTV",
   "readTime": "3 min",
   "category": "Tutoriais",
@@ -136,7 +136,7 @@ export const POSTS: BlogPost[] = [
       "id": "perguntas",
       "heading": "Passo 4: as perguntas",
       "paragraphs": [
-        "Antes de fechar, pergunte no WhatsApp: como funciona a renovação ao fim dos 12 meses? Como funciona o cancelamento? As condições de renovação devem ser confirmadas no WhatsApp antes de assinar. Para cancelamento ou troca de plano, fale no WhatsApp antes de assinar. E qual é o horário de atendimento? Atendimento 24 horas por dia, 7 dias por semana, pelo WhatsApp. Anote as respostas."
+        "Antes de fechar, pergunte no WhatsApp: como funciona a renovação ao fim dos 12 meses? Como funciona o cancelamento? As condições de renovação devem ser confirmadas no WhatsApp antes de assinar. Para cancelamento ou troca de plano, fale no WhatsApp antes de assinar. E qual é o horário de atendimento pelo WhatsApp? Anote as respostas."
       ],
       "bullets": []
     },
@@ -172,7 +172,7 @@ export const POSTS: BlogPost[] = [
   "description": "Desconto no plano anual de IPTV: quanto você economiza contra o mensal, o trimestral e o semestral — e quando o desconto vale a pena.",
   "lead": "O plano anual de IPTV é, na prática, um desconto pelo compromisso de 12 meses. Este artigo mostra exatamente quanto você economiza — e quando esse desconto vale a pena de verdade.",
   "imageAlt": "Desconto no plano anual de IPTV: quanto você economiza | Anual IPTV",
-  "date": "2026-11-15",
+  "date": "2026-12-25",
   "author": "Equipe Anual IPTV",
   "readTime": "3 min",
   "category": "Planos & Pagamento",
@@ -193,7 +193,7 @@ export const POSTS: BlogPost[] = [
         "Quanto mais longo o plano, menor o custo mensal — e o anual é o menor de todos. O comparativo completo está em anual vs mensal."
       ],
       "bullets": [
-        "Contra o mensal: 12 × R$35 = R$420 no ano. O anual (R$300) economiza R$140 — quatro meses de mensal grátis, na prática.",
+        "Contra o mensal: 12 × R$35 = R$420 no ano. O anual (R$300) economiza R$120 em relação a 12 meses no mensal.",
         "Contra o trimestral: 4 × R$100 = R$360 no ano. O anual economiza R$80.",
         "Contra o semestral: 2 × R$170 = R$340 no ano. O anual economiza R$60."
       ]
@@ -202,7 +202,7 @@ export const POSTS: BlogPost[] = [
       "id": "vale",
       "heading": "Quando o desconto vale a pena",
       "paragraphs": [
-        "O desconto vale a pena quando você usa o serviço o ano inteiro: assiste todo dia, em casa, nos mesmos aparelhos. Nesse caso, os R$140 economizados contra o mensal são reais — e o anual é a melhor compra.",
+        "O desconto vale a pena quando você usa o serviço o ano inteiro: assiste todo dia, em casa, nos mesmos aparelhos. Nesse caso, os R$120 economizados contra o mensal são reais — e o anual é a melhor compra.",
         "Vale também para a família: dividido por quatro pessoas, o anual sai por menos de R$6 por pessoa por mês. O artigo sobre o plano anual para a família faz essa conta com calma."
       ],
       "bullets": []
@@ -263,7 +263,7 @@ export const POSTS: BlogPost[] = [
   "description": "IPTV anual com teste grátis: como testar antes de fechar 12 meses e o que avaliar durante o teste.",
   "lead": "Ninguém deveria fechar 12 meses sem testar. Este artigo explica como o teste grátis funciona antes do plano anual — e o que avaliar nele.",
   "imageAlt": "IPTV anual com teste grátis: como funciona | Anual IPTV",
-  "date": "2026-11-08",
+  "date": "2026-12-25",
   "author": "Equipe Anual IPTV",
   "readTime": "4 min",
   "category": "Guias IPTV",
@@ -347,7 +347,7 @@ export const POSTS: BlogPost[] = [
   "description": "Plano anual de IPTV em mais de um aparelho: telas simultâneas, como funciona em cada aparelho e as perguntas certas antes de assinar.",
   "lead": "TV na sala, TV no quarto, celular no bolso — a casa inteira quer assistir. Mas o plano anual permite quantos aparelhos ao mesmo tempo? Este guia explica o que perguntar antes de assinar.",
   "imageAlt": "Plano anual de IPTV em mais de um aparelho: o que perguntar | Anual IPTV",
-  "date": "2026-11-01",
+  "date": "2026-12-25",
   "author": "Equipe Anual IPTV",
   "readTime": "4 min",
   "category": "Planos & Pagamento",
@@ -435,7 +435,7 @@ export const POSTS: BlogPost[] = [
   "description": "IPTV anual ou semestral: compare preços, custo mensal, economia e compromisso — e descubra qual plano combina com o seu uso.",
   "lead": "Anual R$300 ou semestral R$170? A diferença parece pequena, mas a conta e o compromisso mudam. Este guia compara os dois planos lado a lado para você escolher com certeza.",
   "imageAlt": "IPTV anual ou semestral: qual plano escolher? | Anual IPTV",
-  "date": "2026-10-24",
+  "date": "2026-12-25",
   "author": "Equipe Anual IPTV",
   "readTime": "4 min",
   "category": "Comparativos",
@@ -524,9 +524,9 @@ export const POSTS: BlogPost[] = [
   "title": "IPTV anual vs mensal: qual vale mais a pena?",
   "seoTitle": "IPTV anual vs mensal: qual vale mais a pena? | Blog Anual IPTV",
   "description": "IPTV anual vs mensal: compare preços, custo mensal, economia no ano e para quem cada plano vale mais a pena.",
-  "lead": "A diferença entre o anual e o mensal é de R$140 por ano — mas a resposta certa depende de você já ter testado o serviço. Veja a comparação completa.",
+  "lead": "A diferença entre o anual e o mensal é de R$120 por ano — mas a resposta certa depende de você já ter testado o serviço. Veja a comparação completa.",
   "imageAlt": "IPTV anual vs mensal: qual vale mais a pena? | Anual IPTV",
-  "date": "2026-10-16",
+  "date": "2026-12-25",
   "author": "Equipe Anual IPTV",
   "readTime": "3 min",
   "category": "Comparativos",
@@ -567,7 +567,7 @@ export const POSTS: BlogPost[] = [
       "id": "conclusao",
       "heading": "Conclusão",
       "paragraphs": [
-        "A ordem certa é: teste grátis, depois mensal, depois anual. Quem pula o teste e fecha o ano no escuro economiza R$140 e arrisca R$300. Teste primeiro no WhatsApp."
+        "A ordem certa é: teste grátis, depois mensal, depois anual. Quem pula o teste e fecha o ano no escuro economiza R$120 e arrisca R$300. Teste primeiro no WhatsApp."
       ],
       "bullets": []
     }
@@ -595,7 +595,7 @@ export const POSTS: BlogPost[] = [
   "description": "IPTV plano anual para a família: grade para todas as idades, custo por pessoa e o que perguntar sobre telas simultâneas.",
   "lead": "Quando a casa inteira assiste, o plano anual fica ainda mais barato por pessoa. Este artigo mostra como avaliar o anual para a família.",
   "imageAlt": "IPTV plano anual para a família: um ano de TV para todos | Anual IPTV",
-  "date": "2026-10-08",
+  "date": "2026-12-25",
   "author": "Equipe Anual IPTV",
   "readTime": "4 min",
   "category": "Planos & Pagamento",
@@ -679,7 +679,7 @@ export const POSTS: BlogPost[] = [
   "description": "IPTV plano anual vale a pena? A conta completa: custo mensal, economia no ano, para quem vale e quando o mensal é melhor.",
   "lead": "Fechar 12 meses de IPTV é uma decisão de R$300 — e a pergunta certa não é se o anual é bom, e sim se ele é bom para você. Este artigo faz a conta completa, sem enrolação.",
   "imageAlt": "IPTV plano anual vale a pena? A conta completa | Anual IPTV",
-  "date": "2026-09-29",
+  "date": "2026-12-25",
   "author": "Equipe Anual IPTV",
   "readTime": "4 min",
   "category": "Planos & Pagamento",
@@ -689,7 +689,7 @@ export const POSTS: BlogPost[] = [
       "heading": "A conta: quanto custa o ano em cada plano",
       "paragraphs": [
         "Os planos oficiais são: Mensal R$35, Trimestral R$100, Semestral R$170 e Anual R$300. Um ano no mensal custaria 12 × R$35 = R$420. Um ano no trimestral custaria 4 × R$100 = R$360. Um ano no semestral custaria 2 × R$170 = R$340. O anual custa R$300 — o menor custo mensal, cerca de R$25,00 por mês.",
-        "A diferença é real: R$140 a menos que o mensal ao longo de um ano, R$80 a menos que o trimestral e R$60 a menos que o semestral. Mas a economia só existe se você usar o ano inteiro — e é aí que a decisão se define."
+        "A diferença é real: R$120 a menos que o mensal ao longo de um ano, R$100 a menos que o trimestral e R$40 a menos que o semestral. Mas a economia só existe se você usar o ano inteiro — e é aí que a decisão se define."
       ],
       "bullets": []
     },
@@ -715,7 +715,7 @@ export const POSTS: BlogPost[] = [
       "id": "economia",
       "heading": "A economia real — e o que ela exige",
       "paragraphs": [
-        "A economia do anual é de R$140 no ano contra o mensal — mas ela exige compromisso: 12 meses do mesmo serviço. Se você parar de usar no sexto mês, a economia vira prejuízo: R$300 pagos por seis meses de uso, contra R$210 que seis meses no mensal custariam.",
+        "A economia do anual é de R$120 no ano contra o mensal — mas ela exige compromisso: 12 meses do mesmo serviço. Se você parar de usar no sexto mês, a economia vira prejuízo: R$300 pagos por seis meses de uso, contra R$210 que seis meses no mensal custariam.",
         "Por isso, a regra é: só feche o anual depois do teste. Peça o teste grátis de 4 horas, assista nos seus horários, nos seus canais e no seu aparelho — e, se o teste aprovar, feche o anual tranquilo. A economia é real, mas só para quem usa."
       ],
       "bullets": []
@@ -763,7 +763,7 @@ export const POSTS: BlogPost[] = [
   "description": "Renovação do plano anual IPTV: quando vence, como renovar, o que muda no preço e como não ficar sem TV.",
   "lead": "Doze meses passam rápido — e a renovação chega. Este artigo explica como ela funciona e como se preparar para ela.",
   "imageAlt": "Renovação do plano anual IPTV: como funciona | Anual IPTV",
-  "date": "2026-09-20",
+  "date": "2026-12-25",
   "author": "Equipe Anual IPTV",
   "readTime": "4 min",
   "category": "Planos & Pagamento",

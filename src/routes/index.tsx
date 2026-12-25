@@ -336,7 +336,7 @@ function GeoSummarySection() {
             <dl className="mt-5 grid grid-cols-2 gap-4 border-t border-white/10 pt-5 text-sm">
               <div>
                 <dt className="text-xs uppercase tracking-wider text-muted-foreground">Catálogo</dt>
-                <dd className="mt-1 font-semibold text-foreground">35.000+ canais e VOD</dd>
+                <dd className="mt-1 font-semibold text-foreground">mais de 35 mil canais e conteúdos</dd>
               </div>
               <div>
                 <dt className="text-xs uppercase tracking-wider text-muted-foreground">Conexões</dt>

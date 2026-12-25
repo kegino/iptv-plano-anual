@@ -56,6 +56,7 @@ function PlanosPage() {
       </div>
       <section className="container-page pb-20">
         <SectionHeading
+          as="h1"
           eyebrow={SITE.plansEyebrow}
           title={<>Escolha o plano ideal <span className="text-primary">para seu uso</span></>}
           description={SITE.plansDescription}
